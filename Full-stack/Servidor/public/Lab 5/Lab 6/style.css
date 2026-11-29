@@ -1,0 +1,38 @@
+/* CSS: Cor do fundo da página */
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    
+    /* CSS: Centralização de todos os elementos na página */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+h1 {
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* Estilo e borda do Canvas */
+canvas {
+    border: 2px solid #333333;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo do link para voltar */
+.btn-back {
+    margin-top: 20px;
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+.btn-back:hover {
+    text-decoration: underline;
+}

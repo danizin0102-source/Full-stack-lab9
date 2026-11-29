@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog</title>
+    <link rel="stylesheet" href="/Lab_9/style.css">
+</head>
+<body>
+    <h1>Blog</h1>
+    <a href="/cadastrar_post" class="botao">Criar novo post</a>
+
+    <% if (posts.length === 0) { %>
+        <p>Nenhum post cadastrado ainda.</p>
+    <% } %>
+
+    <% for (const post of posts) { %>
+        <article class="post">
+            <h2><%= post.titulo %></h2>
+            <p class="resumo"><%= post.resumo %></p>
+            <p class="conteudo"><%= post.conteudo %></p>
+            <p class="data"><%= post.data_criacao %></p>
+        </article>
+    <% } %>
+
+    <p><a href="/">Projetos</a></p>
+</body>
+</html>

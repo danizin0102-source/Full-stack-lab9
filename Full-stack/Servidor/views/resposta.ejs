@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title><%= locals.titulo || 'Resposta' %></title>
+    <link rel="stylesheet" href="/Lab_8/style.css">
+</head>
+<body>
+    <main>
+        <h1><%= locals.titulo || 'Resposta' %></h1>
+        <p class="<%= locals.status === 'erro' ? 'erro' : 'ok' %>"><%= resposta %></p>
+        <% if (locals.metodo) { %>
+            <p><%= metodo %></p>
+        <% } %>
+        <p><a href="/">Projetos</a> | <a href="/cadastra">Cadastro</a> | <a href="/login">Login</a></p>
+    </main>
+</body>
+</html>

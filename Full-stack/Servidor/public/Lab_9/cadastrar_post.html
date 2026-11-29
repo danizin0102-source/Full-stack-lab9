@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar post</title>
+    <link rel="stylesheet" href="/Lab_9/style.css">
+</head>
+<body>
+    <h1>Cadastrar post</h1>
+    <form action="/cadastrar_post" method="post">
+        <input type="text" name="titulo" placeholder="Título" required>
+        <input type="text" name="resumo" placeholder="Resumo" required>
+        <textarea name="conteudo" rows="8" placeholder="Conteúdo" required></textarea>
+        <input type="submit" value="Publicar" class="botao">
+    </form>
+    <p><a href="/blog">Voltar ao blog</a> | <a href="/">Projetos</a></p>
+</body>
+</html>
